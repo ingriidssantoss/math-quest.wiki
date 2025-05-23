@@ -4,7 +4,7 @@ Aqui você encontrará todos os documentos, decisões, sprints e materiais técn
 ---
 
 ## 📝 Relatórios de Sprint  
-Todo relatório semanal estará disponível neste link: [Sprints Semanais](https://github.com/ingriidssantoss/math-quest/wiki/Sprints-Semanais)
+Todo relatório semanal estará disponível neste link: [Sprints Semanais](https://github.com/ingriidssantoss/math-quest/wiki/Home)
 
 ---
 
