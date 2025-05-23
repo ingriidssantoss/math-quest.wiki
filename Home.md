@@ -35,7 +35,7 @@ Nosso objetivo principal é oferecer uma experiência educacional acessível e e
   
 - [Termo de Abertura do Projeto (TAP)](https://docs.google.com/document/d/196yalUGM1tjZy6han6jQ4W-XOyM8FrpE/edit?usp=sharing&ouid=110993793258660106639&rtpof=true&sd=true/Termo-de-Abertura)
 - [Documento de Escopo](https://docs.google.com/document/d/1gnd9Sj-us3pZxkO-UEE1OICpnoYUyyPs/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
-- [Documento de Visão](https://docs.google.com/document/d/1V49X2pl7hYRNnwpe8oFAd8cA0m4sH_bL/edit?usp=sharing&ouid=110993793258660106639&rtpof=true&sd=true/Documento-de-Visao)  
+- [Documento de Visão](https://docs.google.com/document/d/1HqQphwCbtCe3BWTlX50aNoO5UIBoL6MX/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
 - [Documento de Requisitos](https://docs.google.com/document/d/1Bf6zWFuajl7Ag2FmBSVQTP57N8npPDLx/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
 - [Documento de Arquitetura]  
 - [Documento de Modelagem de Dados] 
