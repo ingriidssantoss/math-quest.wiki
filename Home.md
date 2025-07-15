@@ -25,8 +25,8 @@ Nosso objetivo principal é oferecer uma experiência educacional acessível e e
 | Nome               | Função             | GitHub                                          |
 |--------------------|--------------------|------------------------------------------------|
 | Erimilson Silva    | Full-Stack         | [@Erysilva98](https://github.com/Erysilva98)   |
-| Victoria Tiburcio  | UX Designer        | [@Mavi-Tiburcio](https://github.com/mavitiburcio) |
-| Ingrid Santos      | Infra / DevSecOps  | [@ingriidssantoss](https://github.com/ingriidssantoss) |
+| Victoria Tiburcio  | Documentação        | [@Mavi-Tiburcio](https://github.com/mavitiburcio) |
+| Ingrid Santos      | Documentação  | [@ingriidssantoss](https://github.com/ingriidssantoss) |
 | Cristina Silva     | Documentação       | [@crissilvacs](https://github.com/crissilvacs) |
 
 ---
@@ -38,10 +38,8 @@ Nosso objetivo principal é oferecer uma experiência educacional acessível e e
 - [Documento de Visão](https://docs.google.com/document/d/1HqQphwCbtCe3BWTlX50aNoO5UIBoL6MX/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
 - [Documento de Requisitos](https://docs.google.com/document/d/1Bf6zWFuajl7Ag2FmBSVQTP57N8npPDLx/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
 - [Documento de Arquitetura]  
-- [Documento de Modelagem de Dados] 
-- [Modelagem de Ameaças]  
+- [Documento de Modelagem de Dados]  
 - [Guia de Boas Práticas de Desenvolvimento Seguro]
-- [Guia de Execução e Configuração]
 - [Análise de Concorrência]  
 
 ---
