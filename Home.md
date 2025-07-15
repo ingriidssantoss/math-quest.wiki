@@ -33,13 +33,12 @@ Nosso objetivo principal é oferecer uma experiência educacional acessível e e
 
 ## 📚 Documentação  
   
-- [Termo de Abertura do Projeto (TAP)](https://docs.google.com/document/d/196yalUGM1tjZy6han6jQ4W-XOyM8FrpE/edit?usp=sharing&ouid=110993793258660106639&rtpof=true&sd=true/Termo-de-Abertura)
-- [Documento de Escopo](https://docs.google.com/document/d/1gnd9Sj-us3pZxkO-UEE1OICpnoYUyyPs/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
-- [Documento de Visão](https://docs.google.com/document/d/1HqQphwCbtCe3BWTlX50aNoO5UIBoL6MX/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
-- [Documento de Requisitos](https://docs.google.com/document/d/1Bf6zWFuajl7Ag2FmBSVQTP57N8npPDLx/edit?usp=sharing&ouid=105992776453643365694&rtpof=true&sd=true)  
-- [Documento de Arquitetura]  
-- [Documento de Modelagem de Dados]  
-- [Guia de Boas Práticas de Desenvolvimento Seguro]
+- [Termo de Abertura do Projeto (TAP)](https://docs.google.com/document/d/18gmeKDyC4JS3aIJuG-XlqDnVGTo295N0x4nVfLPhsBk/edit?usp=sharing)
+- [Documento de Escopo](https://docs.google.com/document/d/1lKnzHxw2EmW5ryMOKuOt8ZGGafruNv2K3C22lzJb5P4/edit?usp=sharing)  
+- [Documento de Visão](https://docs.google.com/document/d/1_cbpcW7hDOvXxvyQYc_2H5O5JPuKEHihozYcNv6gGPA/edit?usp=sharing)  
+- [Documento de Requisitos](https://docs.google.com/document/d/15rSHHxUmyyjmlC21Mieq7YYKxxxsOSIq/edit?usp=sharing&ouid=110993793258660106639&rtpof=true&sd=true)  
+- [Documento de Arquitetura](https://docs.google.com/document/d/1u9WHZG0fdEikRO_vLFvx-Hw3FDGbHoUf/edit?usp=sharing&ouid=110993793258660106639&rtpof=true&sd=true)    
+- [Guia de Boas Práticas de Desenvolvimento](https://docs.google.com/document/d/13aEY6XqzT8LEqGV2x641heDZ630leZNbjKNs_duMtmI/edit?usp=sharing)
 - [Análise de Concorrência]  
 
 ---
